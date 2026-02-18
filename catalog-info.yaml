@@ -1,0 +1,21 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: backend-tests-python-yxgwodia-gitops
+  description: This is GitOps manifest for backend-tests-python-yxgwodia   
+  links:
+    - url: https://www.redhat.com/en/solutions/trusted-software-supply-chain
+      title: Trusted Secure Supply Chain 
+      icon: dashboard
+      type: admin-dashboard
+  annotations:    
+    argocd/app-selector: tssc/gitops=backend-tests-python-yxgwodia
+    backstage.io/kubernetes-id: backend-tests-python-yxgwodia 
+    backstage.io/techdocs-ref: dir:. 
+    github.com/project-slug: chetna14manku-org/backend-tests-python-yxgwodia-gitops
+spec:
+  type: gitops
+  owner: user:guest 
+  lifecycle: experimental
+  dependsOn:
+    - component:backend-tests-python-yxgwodia
